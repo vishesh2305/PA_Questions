@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 14:48:14.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 15:02:12.
 
-**Solved:** 231 · 🟢 Easy 106 · 🟡 Medium 114 · 🔴 Hard 11
+**Solved:** 232 · 🟢 Easy 107 · 🟡 Medium 114 · 🔴 Hard 11
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -181,6 +181,7 @@
 | 596 | [Classes With at Least 5 Students](596-classes-with-at-least-5-students) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 621 | [Task Scheduler](621-task-scheduler) | 🟡 Medium | Java | 1 | 2026-10-30 |
 | 622 | [Design Circular Queue](622-design-circular-queue) | 🟡 Medium | Java | 5 | 2026-11-20 |
+| 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers) | 🟢 Easy | Java | 1 | 2026-11-29 |
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 662 | [Maximum Width of Binary Tree](662-maximum-width-of-binary-tree) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 678 | [Valid Parenthesis String](678-valid-parenthesis-string) | 🟡 Medium | Java | 4 | 2026-11-20 |
