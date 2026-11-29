@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 16:43:58.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 16:49:55.
 
 **Solved:** 232 · 🟢 Easy 107 · 🟡 Medium 114 · 🔴 Hard 11
 
@@ -140,7 +140,7 @@
 | 237 | [Delete Node in a Linked List](237-delete-node-in-a-linked-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 239 | [Sliding Window Maximum](239-sliding-window-maximum) | 🔴 Hard | Java | 6 | 2026-11-20 |
-| 242 | [Valid Anagram](242-valid-anagram) | 🟢 Easy | Java | 6 | 2026-11-29 |
+| 242 | [Valid Anagram](242-valid-anagram) | 🟢 Easy | Java | 7 | 2026-11-29 |
 | 278 | [First Bad Version](278-first-bad-version) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 283 | [Move Zeroes](283-move-zeroes) | 🟢 Easy | Java | 5 | 2026-11-23 |
 | 287 | [Find the Duplicate Number](287-find-the-duplicate-number) | 🟡 Medium | Java | 4 | 2026-11-20 |
