@@ -2,34 +2,33 @@
 // https://leetcode.com/problems/valid-anagram/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-11-20 12:50:43
-// Runtime:    17 ms (beats 20.18%)
-// Memory:     46 MB (beats 41.39%)
+// Submitted:  2026-11-29 16:43:48
+// Runtime:    15 ms (beats 27.79%)
+// Memory:     46.3 MB (beats 18.26%)
 // Topics:     Hash Table, String, Sorting
 
 class Solution {
     public boolean isAnagram(String s, String t) {
-        HashMap<Character, Integer> map = new HashMap<>();
-
-        for(char ch: s.toCharArray()){
-            map.put(ch, map.getOrDefault(ch, 0)+1);
-        }
+        if(s.length() != t.length()) return false;
 
 
-        for(char c : t.toCharArray()){
-            if(map.containsKey(c)){
-                map.put(c, map.get(c)-1);
-                if(map.get(c) == 0){
-                    map.remove(c);
-                };
+        Map<Character, Integer> map = new HashMap<>();
+
+        for(char c : s.toCharArray()){
+            map.put(c, map.getOrDefault(c, 0)+1);
+        };
+
+        for(char a : t.toCharArray()){
+            if(map.containsKey(a)){
+                map.put(a, map.get(a)-1);
+                if(map.get(a) == 0){
+                    map.remove(a);
+                }
             }else{
                 return false;
             }
         }
 
-        if(!map.isEmpty()){
-            return false;
-        }
         return true;
 
     }
