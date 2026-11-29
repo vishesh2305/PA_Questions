@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 14:40:21.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-11-29 14:48:14.
 
 **Solved:** 231 · 🟢 Easy 106 · 🟡 Medium 114 · 🔴 Hard 11
 
@@ -100,7 +100,7 @@
 | 145 | [Binary Tree Postorder Traversal](145-binary-tree-postorder-traversal) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation) | 🟡 Medium | C++, Java | 7 | 2026-11-25 |
 | 151 | [Reverse Words in a String](151-reverse-words-in-a-string) | 🟡 Medium | Java | 4 | 2026-11-20 |
-| 152 | [Maximum Product Subarray](152-maximum-product-subarray) | 🟡 Medium | Java | 1 | 2026-11-29 |
+| 152 | [Maximum Product Subarray](152-maximum-product-subarray) | 🟡 Medium | Java | 2 | 2026-11-29 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array) | 🟡 Medium | Python | 4 | 2026-11-20 |
 | 155 | [Min Stack](155-min-stack) | 🟡 Medium | Java | 1 | 2026-11-22 |
 | 160 | [Intersection of Two Linked Lists](160-intersection-of-two-linked-lists) | 🟢 Easy | Java | 4 | 2026-11-20 |
