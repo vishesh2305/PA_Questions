@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-01 12:00:31.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-02 14:11:39.
 
-**Solved:** 233 · 🟢 Easy 107 · 🟡 Medium 115 · 🔴 Hard 11
+**Solved:** 234 · 🟢 Easy 107 · 🟡 Medium 115 · 🔴 Hard 12
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | 35 | [Search Insert Position](35-search-insert-position) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 40 | [Combination Sum II](40-combination-sum-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
+| 41 | [First Missing Positive](41-first-missing-positive) | 🔴 Hard | Java | 1 | 2026-12-02 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water) | 🔴 Hard | Java | 8 | 2026-12-01 |
 | 46 | [Permutations](46-permutations) | 🟡 Medium | Java | 7 | 2026-11-20 |
 | 47 | [Permutations II](47-permutations-ii) | 🟡 Medium | Java | 6 | 2026-11-20 |
