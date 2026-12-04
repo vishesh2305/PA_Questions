@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-03 17:29:13.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-04 21:06:42.
 
-**Solved:** 235 · 🟢 Easy 108 · 🟡 Medium 115 · 🔴 Hard 12
+**Solved:** 236 · 🟢 Easy 109 · 🟡 Medium 115 · 🔴 Hard 12
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -241,3 +241,4 @@
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 2965 | [Find Missing and Repeated Values](2965-find-missing-and-repeated-values) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](3010-divide-an-array-into-subarrays-with-minimum-cost-i) | 🟢 Easy | C++ | 4 | 2026-11-20 |
+| 3884 | [First Matching Character From Both Ends](3884-first-matching-character-from-both-ends) | 🟢 Easy | Java | 1 | 2026-12-04 |
