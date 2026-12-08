@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-04 21:11:09.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-08 11:20:19.
 
-**Solved:** 236 · 🟢 Easy 109 · 🟡 Medium 115 · 🔴 Hard 12
+**Solved:** 237 · 🟢 Easy 109 · 🟡 Medium 116 · 🔴 Hard 12
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -236,6 +236,7 @@
 | 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 2073 | [Time Needed to Buy Tickets](2073-time-needed-to-buy-tickets) | 🟢 Easy | C++, Java | 5 | 2026-11-20 |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 2256 | [Minimum Average Difference](2256-minimum-average-difference) | 🟡 Medium | Java | 1 | 2026-12-08 |
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](2461-maximum-sum-of-distinct-subarrays-with-length-k) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 2643 | [Row With Maximum Ones](2643-row-with-maximum-ones) | 🟢 Easy | Java | 1 | 2026-12-03 |
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates) | 🟢 Easy | C++ | 4 | 2026-11-20 |
