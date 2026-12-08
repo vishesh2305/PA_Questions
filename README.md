@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-08 18:21:20.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-08 19:43:26.
 
-**Solved:** 237 · 🟢 Easy 109 · 🟡 Medium 116 · 🔴 Hard 12
+**Solved:** 238 · 🟢 Easy 109 · 🟡 Medium 116 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -199,6 +199,7 @@
 | 841 | [Keys and Rooms](841-keys-and-rooms) | 🟡 Medium | Java | 2 | 2026-11-15 |
 | 875 | [Koko Eating Bananas](875-koko-eating-bananas) | 🟡 Medium | Java | 7 | 2026-11-22 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 879 | [Profitable Schemes](879-profitable-schemes) | 🔴 Hard | Java | 1 | 2026-12-08 |
 | 912 | [Sort an Array](912-sort-an-array) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls) | 🟢 Easy | Java | 1 | 2026-10-06 |
