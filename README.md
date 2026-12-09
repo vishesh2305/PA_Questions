@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 01:19:22.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 03:03:23.
 
 **Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
 
@@ -117,7 +117,7 @@
 | 189 | [Rotate Array](189-rotate-array) | 🟡 Medium | Java | 5 | 2026-11-22 |
 | 196 | [Delete Duplicate Emails](196-delete-duplicate-emails) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 197 | [Rising Temperature](197-rising-temperature) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
-| 198 | [House Robber](198-house-robber) | 🟡 Medium | C++ | 4 | 2026-11-20 |
+| 198 | [House Robber](198-house-robber) | 🟡 Medium | C++, Java | 5 | 2026-12-10 |
 | 199 | [Binary Tree Right Side View](199-binary-tree-right-side-view) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 200 | [Number of Islands](200-number-of-islands) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 202 | [Happy Number](202-happy-number) | 🟢 Easy | Java | 3 | 2026-11-22 |
