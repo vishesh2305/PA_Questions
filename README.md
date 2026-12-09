@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 01:15:30.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 01:19:22.
 
 **Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
 
@@ -42,7 +42,7 @@
 | 47 | [Permutations II](47-permutations-ii) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 48 | [Rotate Image](48-rotate-image) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 49 | [Group Anagrams](49-group-anagrams) | 🟡 Medium | Java | 6 | 2026-11-20 |
-| 50 | [Pow(x, n)](50-powx-n) | 🟡 Medium | Java | 5 | 2026-12-10 |
+| 50 | [Pow(x, n)](50-powx-n) | 🟡 Medium | Java | 6 | 2026-12-10 |
 | 51 | [N-Queens](51-n-queens) | 🔴 Hard | Java | 4 | 2026-11-20 |
 | 53 | [Maximum Subarray](53-maximum-subarray) | 🟡 Medium | Java | 8 | 2026-11-28 |
 | 54 | [Spiral Matrix](54-spiral-matrix) | 🟡 Medium | Java | 4 | 2026-11-20 |
@@ -148,7 +148,7 @@
 | 326 | [Power of Three](326-power-of-three) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 328 | [Odd Even Linked List](328-odd-even-linked-list) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 342 | [Power of Four](342-power-of-four) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 344 | [Reverse String](344-reverse-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 344 | [Reverse String](344-reverse-string) | 🟢 Easy | Java | 5 | 2026-12-10 |
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements) | 🟡 Medium | Java | 7 | 2026-11-20 |
 | 384 | [Shuffle an Array](384-shuffle-an-array) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 387 | [First Unique Character in a String](387-first-unique-character-in-a-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
