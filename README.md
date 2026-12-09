@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 00:05:24.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 00:38:00.
 
 **Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
 
@@ -166,7 +166,7 @@
 | 496 | [Next Greater Element I](496-next-greater-element-i) | 🟢 Easy | Java | 3 | 2026-10-13 |
 | 501 | [Find Mode in Binary Search Tree](501-find-mode-in-binary-search-tree) | 🟢 Easy | Java | 1 | 2026-11-09 |
 | 503 | [Next Greater Element II](503-next-greater-element-ii) | 🟡 Medium | Java | 2 | 2026-10-13 |
-| 509 | [Fibonacci Number](509-fibonacci-number) | 🟢 Easy | Java | 7 | 2026-11-20 |
+| 509 | [Fibonacci Number](509-fibonacci-number) | 🟢 Easy | Java | 8 | 2026-12-10 |
 | 511 | [Game Play Analysis I](511-game-play-analysis-i) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 513 | [Find Bottom Left Tree Value](513-find-bottom-left-tree-value) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 516 | [Longest Palindromic Subsequence](516-longest-palindromic-subsequence) | 🟡 Medium | Java | 1 | 2026-11-26 |
