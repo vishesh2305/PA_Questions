@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 11:23:41.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 13:01:56.
 
-**Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
+**Solved:** 240 · 🟢 Easy 110 · 🟡 Medium 117 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -195,6 +195,7 @@
 | 733 | [Flood Fill](733-flood-fill) | 🟢 Easy | Java | 8 | 2026-11-20 |
 | 735 | [Asteroid Collision](735-asteroid-collision) | 🟡 Medium | Java | 2 | 2026-11-17 |
 | 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 779 | [K-th Symbol in Grammar](779-k-th-symbol-in-grammar) | 🟡 Medium | Java | 1 | 2026-12-10 |
 | 796 | [Rotate String](796-rotate-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 841 | [Keys and Rooms](841-keys-and-rooms) | 🟡 Medium | Java | 2 | 2026-11-15 |
 | 875 | [Koko Eating Bananas](875-koko-eating-bananas) | 🟡 Medium | Java | 7 | 2026-11-22 |
