@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 03:03:23.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 11:16:52.
 
 **Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
 
@@ -124,7 +124,7 @@
 | 203 | [Remove Linked List Elements](203-remove-linked-list-elements) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 204 | [Count Primes](204-count-primes) | 🟡 Medium | C++, Java | 7 | 2026-11-20 |
 | 205 | [Isomorphic Strings](205-isomorphic-strings) | 🟢 Easy | Java | 1 | 2026-11-20 |
-| 206 | [Reverse Linked List](206-reverse-linked-list) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 206 | [Reverse Linked List](206-reverse-linked-list) | 🟢 Easy | Java | 5 | 2026-12-10 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array) | 🟡 Medium | Java | 3 | 2026-11-15 |
 | 216 | [Combination Sum III](216-combination-sum-iii) | 🟡 Medium | Java | 5 | 2026-11-20 |
