@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 11:16:52.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 11:23:41.
 
 **Solved:** 239 · 🟢 Easy 110 · 🟡 Medium 116 · 🔴 Hard 13
 
@@ -25,7 +25,7 @@
 | 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists) | 🟢 Easy | Java | 6 | 2026-11-21 |
 | 22 | [Generate Parentheses](22-generate-parentheses) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 23 | [Merge k Sorted Lists](23-merge-k-sorted-lists) | 🔴 Hard | Java | 1 | 2026-10-14 |
-| 24 | [Swap Nodes in Pairs](24-swap-nodes-in-pairs) | 🟡 Medium | C++ | 4 | 2026-11-20 |
+| 24 | [Swap Nodes in Pairs](24-swap-nodes-in-pairs) | 🟡 Medium | C++, Java | 5 | 2026-12-10 |
 | 25 | [Reverse Nodes in k-Group](25-reverse-nodes-in-k-group) | 🔴 Hard | Java | 4 | 2026-11-20 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 27 | [Remove Element](27-remove-element) | 🟢 Easy | C++ | 4 | 2026-11-20 |
