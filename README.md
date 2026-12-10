@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 17:56:05.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-10 17:59:35.
 
 **Solved:** 240 · 🟢 Easy 110 · 🟡 Medium 117 · 🔴 Hard 13
 
@@ -57,7 +57,7 @@
 | 74 | [Search a 2D Matrix](74-search-a-2d-matrix) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 75 | [Sort Colors](75-sort-colors) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 76 | [Minimum Window Substring](76-minimum-window-substring) | 🔴 Hard | Java | 6 | 2026-11-20 |
-| 77 | [Combinations](77-combinations) | 🟡 Medium | Java | 5 | 2026-12-10 |
+| 77 | [Combinations](77-combinations) | 🟡 Medium | Java | 6 | 2026-12-10 |
 | 78 | [Subsets](78-subsets) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 79 | [Word Search](79-word-search) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
