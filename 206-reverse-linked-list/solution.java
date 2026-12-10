@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/reverse-linked-list/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-07-09 03:19:06
+// Submitted:  2026-12-10 11:16:41
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     44.2 MB (beats 26.18%)
+// Memory:     43.5 MB (beats 81.68%)
 // Topics:     Linked List, Recursion
 
 /**
@@ -19,20 +19,16 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-
-        if(head==null) return null;
-
-        ListNode curr = head;
-        ListNode next;
-        ListNode prev = null;
-        while(curr != null){
-            next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
+        if(head==null || head.next == null){
+            return head;
         }
-        head= prev;
-        return head;
-        
+
+        ListNode newHead = reverseList(head.next);
+
+        head.next.next = head;
+
+        head.next = null;
+
+        return newHead;
     }
 }
