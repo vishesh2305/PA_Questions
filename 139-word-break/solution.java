@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/word-break/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-11 17:15:29
+// Submitted:  2026-12-11 19:43:21
 // Runtime:    9 ms (beats 46.56%)
-// Memory:     45.6 MB (beats 44.48%)
+// Memory:     46 MB (beats 14.43%)
 // Topics:     Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search
 
 class Solution {
@@ -12,9 +12,8 @@ class Solution {
         int n = s.length();
 
         Set<String> wordSet = new HashSet<>(wordDict);
-        
-        boolean[] dp = new boolean[n+1];
 
+        boolean[] dp = new boolean[n+1];
         dp[0] = true;
 
         for(int i=1; i<=n; i++){
@@ -27,6 +26,5 @@ class Solution {
         }
 
         return dp[n];
-
     }
 }
