@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-11 17:15:39.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-11 19:43:29.
 
 **Solved:** 242 · 🟢 Easy 110 · 🟡 Medium 119 · 🔴 Hard 13
 
@@ -94,7 +94,7 @@
 | 136 | [Single Number](136-single-number) | 🟢 Easy | Java | 1 | 2026-11-20 |
 | 137 | [Single Number II](137-single-number-ii) | 🟡 Medium | Java | 1 | 2026-11-20 |
 | 138 | [Copy List with Random Pointer](138-copy-list-with-random-pointer) | 🟡 Medium | Java | 5 | 2026-11-20 |
-| 139 | [Word Break](139-word-break) | 🟡 Medium | Java | 1 | 2026-12-11 |
+| 139 | [Word Break](139-word-break) | 🟡 Medium | Java | 2 | 2026-12-11 |
 | 141 | [Linked List Cycle](141-linked-list-cycle) | 🟢 Easy | Java | 5 | 2026-11-22 |
 | 142 | [Linked List Cycle II](142-linked-list-cycle-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 143 | [Reorder List](143-reorder-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
