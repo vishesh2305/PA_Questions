@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-11 21:49:06.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 00:41:06.
 
 **Solved:** 242 · 🟢 Easy 110 · 🟡 Medium 119 · 🔴 Hard 13
 
@@ -43,7 +43,7 @@
 | 48 | [Rotate Image](48-rotate-image) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 49 | [Group Anagrams](49-group-anagrams) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 50 | [Pow(x, n)](50-powx-n) | 🟡 Medium | Java | 6 | 2026-12-10 |
-| 51 | [N-Queens](51-n-queens) | 🔴 Hard | Java | 4 | 2026-11-20 |
+| 51 | [N-Queens](51-n-queens) | 🔴 Hard | Java | 5 | 2026-12-12 |
 | 53 | [Maximum Subarray](53-maximum-subarray) | 🟡 Medium | Java | 8 | 2026-11-28 |
 | 54 | [Spiral Matrix](54-spiral-matrix) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 56 | [Merge Intervals](56-merge-intervals) | 🟡 Medium | Java | 9 | 2026-11-20 |
