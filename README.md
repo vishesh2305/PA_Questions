@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 00:21:43.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 00:31:48.
 
 **Solved:** 248 · 🟢 Easy 113 · 🟡 Medium 122 · 🔴 Hard 13
 
@@ -82,7 +82,7 @@
 | 112 | [Path Sum](112-path-sum) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 116 | [Populating Next Right Pointers in Each Node](116-populating-next-right-pointers-in-each-node) | 🟡 Medium | Java | 4 | 2026-11-20 |
-| 118 | [Pascal's Triangle](118-pascals-triangle) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 118 | [Pascal's Triangle](118-pascals-triangle) | 🟢 Easy | Java | 5 | 2026-12-13 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock) | 🟢 Easy | Java | 6 | 2026-11-28 |
 | 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 124 | [Binary Tree Maximum Path Sum](124-binary-tree-maximum-path-sum) | 🔴 Hard | Java | 4 | 2026-11-20 |
