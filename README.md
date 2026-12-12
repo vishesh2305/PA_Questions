@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 22:46:01.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 22:54:50.
 
-**Solved:** 245 · 🟢 Easy 111 · 🟡 Medium 121 · 🔴 Hard 13
+**Solved:** 246 · 🟢 Easy 111 · 🟡 Medium 122 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -159,6 +159,7 @@
 | 412 | [Fizz Buzz](412-fizz-buzz) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 424 | [Longest Repeating Character Replacement](424-longest-repeating-character-replacement) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 438 | [Find All Anagrams in a String](438-find-all-anagrams-in-a-string) | 🟡 Medium | Java | 4 | 2026-11-20 |
+| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array) | 🟡 Medium | Java | 1 | 2026-12-12 |
 | 451 | [Sort Characters By Frequency](451-sort-characters-by-frequency) | 🟡 Medium | C++, Java | 5 | 2026-11-20 |
 | 455 | [Assign Cookies](455-assign-cookies) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones) | 🟢 Easy | Java | 4 | 2026-11-20 |
