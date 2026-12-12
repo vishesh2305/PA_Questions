@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 20:50:33.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 22:46:01.
 
 **Solved:** 245 · 🟢 Easy 111 · 🟡 Medium 121 · 🔴 Hard 13
 
@@ -45,7 +45,7 @@
 | 50 | [Pow(x, n)](50-powx-n) | 🟡 Medium | Java | 6 | 2026-12-10 |
 | 51 | [N-Queens](51-n-queens) | 🔴 Hard | Java | 5 | 2026-12-12 |
 | 53 | [Maximum Subarray](53-maximum-subarray) | 🟡 Medium | Java | 8 | 2026-11-28 |
-| 54 | [Spiral Matrix](54-spiral-matrix) | 🟡 Medium | Java | 5 | 2026-12-12 |
+| 54 | [Spiral Matrix](54-spiral-matrix) | 🟡 Medium | Java | 6 | 2026-12-12 |
 | 56 | [Merge Intervals](56-merge-intervals) | 🟡 Medium | Java | 9 | 2026-11-20 |
 | 60 | [Permutation Sequence](60-permutation-sequence) | 🔴 Hard | Java | 8 | 2026-11-20 |
 | 61 | [Rotate List](61-rotate-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
