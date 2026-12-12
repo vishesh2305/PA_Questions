@@ -3,7 +3,7 @@
 **Difficulty:** Easy  
 **Link:** [https://leetcode.com/problems/pascals-triangle/](https://leetcode.com/problems/pascals-triangle/)  
 **Topics:** `Array`, `Dynamic Programming`  
-**Acceptance:** 79.5%
+**Acceptance:** 79.6%
 
 ---
 
