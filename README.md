@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 20:02:58.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-12 20:08:35.
 
-**Solved:** 244 · 🟢 Easy 110 · 🟡 Medium 121 · 🔴 Hard 13
+**Solved:** 245 · 🟢 Easy 111 · 🟡 Medium 121 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -219,6 +219,7 @@
 | 1249 | [Minimum Remove to Make Valid Parentheses](1249-minimum-remove-to-make-valid-parentheses) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 1378 | [Replace Employee ID With The Unique Identifier](1378-replace-employee-id-with-the-unique-identifier) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 1381 | [Design a Stack With Increment Operation](1381-design-a-stack-with-increment-operation) | 🟡 Medium | Java | 2 | 2026-10-12 |
+| 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies) | 🟢 Easy | Java | 1 | 2026-12-12 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](1456-maximum-number-of-vowels-in-a-substring-of-given-length) | 🟡 Medium | Java | 1 | 2026-12-12 |
 | 1470 | [Shuffle the Array](1470-shuffle-the-array) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 1472 | [Design Browser History](1472-design-browser-history) | 🟡 Medium | Java | 4 | 2026-11-20 |
