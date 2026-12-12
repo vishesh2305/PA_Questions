@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/spiral-matrix/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-12 20:50:22
+// Submitted:  2026-12-12 22:45:53
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     42.5 MB (beats 61.30%)
+// Memory:     42.7 MB (beats 26.44%)
 // Topics:     Array, Matrix, Simulation
 
 class Solution {
