@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 00:18:22.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 00:21:43.
 
 **Solved:** 248 · 🟢 Easy 113 · 🟡 Medium 122 · 🔴 Hard 13
 
@@ -208,7 +208,7 @@
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls) | 🟢 Easy | Java | 1 | 2026-10-06 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 989 | [Add to Array-Form of Integer](989-add-to-array-form-of-integer) | 🟢 Easy | Java | 1 | 2026-12-13 |
+| 989 | [Add to Array-Form of Integer](989-add-to-array-form-of-integer) | 🟢 Easy | Java | 2 | 2026-12-13 |
 | 992 | [Subarrays with K Different Integers](992-subarrays-with-k-different-integers) | 🔴 Hard | Java | 1 | 2026-11-19 |
 | 994 | [Rotting Oranges](994-rotting-oranges) | 🟡 Medium | Java | 1 | 2026-12-01 |
 | 997 | [Find the Town Judge](997-find-the-town-judge) | 🟢 Easy | C++ | 4 | 2026-11-20 |
