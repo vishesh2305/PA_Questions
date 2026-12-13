@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 00:31:48.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-13 20:52:01.
 
-**Solved:** 248 · 🟢 Easy 113 · 🟡 Medium 122 · 🔴 Hard 13
+**Solved:** 249 · 🟢 Easy 114 · 🟡 Medium 122 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -233,6 +233,7 @@
 | 1729 | [Find Followers Count](1729-find-followers-count) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 1752 | [Check if Array Is Sorted and Rotated](1752-check-if-array-is-sorted-and-rotated) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 1757 | [Recyclable and Low Fat Products](1757-recyclable-and-low-fat-products) | 🟢 Easy | Pandas | 4 | 2026-11-20 |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters) | 🟢 Easy | Java | 1 | 2026-12-13 |
 | 1863 | [Sum of All Subset XOR Totals](1863-sum-of-all-subset-xor-totals) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 1903 | [Largest Odd Number in String](1903-largest-odd-number-in-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array) | 🟢 Easy | C++ | 4 | 2026-11-20 |
