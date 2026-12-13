@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 00:09:51.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 00:26:48.
 
 **Solved:** 249 · 🟢 Easy 114 · 🟡 Medium 122 · 🔴 Hard 13
 
@@ -176,7 +176,7 @@
 | 541 | [Reverse String II](541-reverse-string-ii) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 543 | [Diameter of Binary Tree](543-diameter-of-binary-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 556 | [Next Greater Element III](556-next-greater-element-iii) | 🟡 Medium | Java | 4 | 2026-11-20 |
-| 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k) | 🟡 Medium | Java | 7 | 2026-11-29 |
+| 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k) | 🟡 Medium | Java | 8 | 2026-12-14 |
 | 567 | [Permutation in String](567-permutation-in-string) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 577 | [Employee Bonus](577-employee-bonus) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 584 | [Find Customer Referee](584-find-customer-referee) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
