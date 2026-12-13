@@ -2,16 +2,15 @@
 // https://leetcode.com/problems/longest-substring-without-repeating-characters/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-01 12:00:21
-// Runtime:    81 ms (beats 13.88%)
-// Memory:     47.7 MB (beats 28.89%)
+// Submitted:  2026-12-13 23:40:22
+// Runtime:    80 ms (beats 15.38%)
+// Memory:     47.7 MB (beats 10.42%)
 // Topics:     Hash Table, String, Sliding Window
 
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         LinkedHashSet<Character> set = new LinkedHashSet<>();
-
-        int MaxLen = 0;
+        int maxlen = 0;
 
         for(char c : s.toCharArray()){
             if(!set.contains(c)){
@@ -22,10 +21,9 @@ class Solution {
                 }
                 set.add(c);
             }
-
-            MaxLen = Math.max(set.size(), MaxLen);
+            maxlen = Math.max(maxlen, set.size());
         }
 
-        return MaxLen;
+        return maxlen;
     }
 }
