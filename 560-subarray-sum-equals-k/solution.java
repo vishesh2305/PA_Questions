@@ -2,19 +2,19 @@
 // https://leetcode.com/problems/subarray-sum-equals-k/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-11-29 15:32:35
-// Runtime:    24 ms (beats 86.38%)
-// Memory:     48.6 MB (beats 40.71%)
+// Submitted:  2026-12-14 00:26:40
+// Runtime:    25 ms (beats 69.49%)
+// Memory:     48.7 MB (beats 7.86%)
 // Topics:     Array, Hash Table, Prefix Sum
 
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-
         int count = 0;
         int currSum = 0;
 
-        map.put(0, 1);
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        map.put(0,1);
 
         for(int i : nums){
             currSum += i;
@@ -22,9 +22,11 @@ class Solution {
             int target = currSum - k;
 
             if(map.containsKey(target)){
-                count+=map.get(target);
+                count += map.get(target);
             }
-            map.put(currSum, map.getOrDefault(currSum, 0)+1);
+
+            map.put(currSum, map.getOrDefault(currSum , 0)+1);
+
         }
 
         return count;
