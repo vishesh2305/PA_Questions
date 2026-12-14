@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 01:37:28.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 01:56:33.
 
 **Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -58,7 +58,7 @@
 | 75 | [Sort Colors](75-sort-colors) | 🟡 Medium | Java | 6 | 2026-12-14 |
 | 76 | [Minimum Window Substring](76-minimum-window-substring) | 🔴 Hard | Java | 6 | 2026-11-20 |
 | 77 | [Combinations](77-combinations) | 🟡 Medium | Java | 6 | 2026-12-10 |
-| 78 | [Subsets](78-subsets) | 🟡 Medium | Java | 5 | 2026-12-15 |
+| 78 | [Subsets](78-subsets) | 🟡 Medium | Java | 6 | 2026-12-15 |
 | 79 | [Word Search](79-word-search) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 83 | [Remove Duplicates from Sorted List](83-remove-duplicates-from-sorted-list) | 🟢 Easy | C++ | 4 | 2026-11-20 |
@@ -73,7 +73,7 @@
 | 101 | [Symmetric Tree](101-symmetric-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 103 | [Binary Tree Zigzag Level Order Traversal](103-binary-tree-zigzag-level-order-traversal) | 🟡 Medium | Java | 6 | 2026-11-20 |
-| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree) | 🟢 Easy | Java | 5 | 2026-12-15 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
 | 108 | [Convert Sorted Array to Binary Search Tree](108-convert-sorted-array-to-binary-search-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
