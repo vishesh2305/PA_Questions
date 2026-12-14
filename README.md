@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 19:04:21.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 19:30:36.
 
-**Solved:** 251 · 🟢 Easy 115 · 🟡 Medium 123 · 🔴 Hard 13
+**Solved:** 252 · 🟢 Easy 116 · 🟡 Medium 123 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -250,6 +250,7 @@
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference) | 🟡 Medium | Java | 3 | 2026-12-08 |
 | 2295 | [Replace Elements in an Array](2295-replace-elements-in-an-array) | 🟡 Medium | Java | 1 | 2026-12-11 |
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](2461-maximum-sum-of-distinct-subarrays-with-length-k) | 🟡 Medium | Java | 4 | 2026-11-20 |
+| 2570 | [Merge Two 2D Arrays by Summing Values](2570-merge-two-2d-arrays-by-summing-values) | 🟢 Easy | Java | 1 | 2026-12-14 |
 | 2643 | [Row With Maximum Ones](2643-row-with-maximum-ones) | 🟢 Easy | Java | 1 | 2026-12-03 |
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 2965 | [Find Missing and Repeated Values](2965-find-missing-and-repeated-values) | 🟢 Easy | Java | 4 | 2026-11-20 |
