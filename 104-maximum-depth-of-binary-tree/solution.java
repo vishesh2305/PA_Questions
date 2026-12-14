@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/maximum-depth-of-binary-tree/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-10-21 20:40:19
+// Submitted:  2026-12-15 01:56:25
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     47 MB (beats 60.57%)
+// Memory:     47 MB (beats 33.71%)
 // Topics:     Tree, Depth-First Search, Breadth-First Search, Binary Tree
 
 /**
@@ -24,10 +24,9 @@
  */
 class Solution {
     public int maxDepth(TreeNode root) {
-
         if(root==null) return 0;
 
-        return (Math.max(maxDepth(root.left), maxDepth(root.right))+1);
-        
+        return (1 + Math.max(maxDepth(root.left), maxDepth(root.right)));
+
     }
 }
