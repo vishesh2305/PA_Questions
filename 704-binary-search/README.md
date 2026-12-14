@@ -3,7 +3,7 @@
 **Difficulty:** Easy  
 **Link:** [https://leetcode.com/problems/binary-search/](https://leetcode.com/problems/binary-search/)  
 **Topics:** `Array`, `Binary Search`  
-**Acceptance:** 61.4%
+**Acceptance:** 61.5%
 
 ---
 
