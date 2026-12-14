@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 21:34:03.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 21:36:44.
 
 **Solved:** 255 · 🟢 Easy 117 · 🟡 Medium 125 · 🔴 Hard 13
 
@@ -111,7 +111,7 @@
 | 169 | [Majority Element](169-majority-element) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 175 | [Combine Two Tables](175-combine-two-tables) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 176 | [Second Highest Salary](176-second-highest-salary) | 🟡 Medium | MySQL | 4 | 2026-11-20 |
-| 179 | [Largest Number](179-largest-number) | 🟡 Medium | Java | 1 | 2026-12-14 |
+| 179 | [Largest Number](179-largest-number) | 🟡 Medium | Java | 2 | 2026-12-14 |
 | 181 | [Employees Earning More Than Their Managers](181-employees-earning-more-than-their-managers) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 182 | [Duplicate Emails](182-duplicate-emails) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 183 | [Customers Who Never Order](183-customers-who-never-order) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
