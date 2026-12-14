@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 11:02:31.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 11:16:15.
 
 **Solved:** 250 · 🟢 Easy 115 · 🟡 Medium 122 · 🔴 Hard 13
 
@@ -32,7 +32,7 @@
 | 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string) | 🟢 Easy | Java | 1 | 2026-09-28 |
 | 31 | [Next Permutation](31-next-permutation) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array) | 🟡 Medium | Java | 7 | 2026-11-23 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array) | 🟡 Medium | C++ | 4 | 2026-11-20 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array) | 🟡 Medium | C++, Java | 5 | 2026-12-14 |
 | 35 | [Search Insert Position](35-search-insert-position) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 40 | [Combination Sum II](40-combination-sum-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
@@ -193,7 +193,7 @@
 | 692 | [Top K Frequent Words](692-top-k-frequent-words) | 🟡 Medium | Java | 1 | 2026-11-18 |
 | 695 | [Max Area of Island](695-max-area-of-island) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 704 | [Binary Search](704-binary-search) | 🟢 Easy | Java | 5 | 2026-12-14 |
+| 704 | [Binary Search](704-binary-search) | 🟢 Easy | Java | 6 | 2026-12-14 |
 | 706 | [Design HashMap](706-design-hashmap) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 733 | [Flood Fill](733-flood-fill) | 🟢 Easy | Java | 8 | 2026-11-20 |
 | 735 | [Asteroid Collision](735-asteroid-collision) | 🟡 Medium | Java | 2 | 2026-11-17 |
