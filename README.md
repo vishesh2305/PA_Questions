@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 18:56:04.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 19:04:21.
 
 **Solved:** 251 · 🟢 Easy 115 · 🟡 Medium 123 · 🔴 Hard 13
 
@@ -63,7 +63,7 @@
 | 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 83 | [Remove Duplicates from Sorted List](83-remove-duplicates-from-sorted-list) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 86 | [Partition List](86-partition-list) | 🟡 Medium | Java | 5 | 2026-11-20 |
-| 88 | [Merge Sorted Array](88-merge-sorted-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 88 | [Merge Sorted Array](88-merge-sorted-array) | 🟢 Easy | Java | 5 | 2026-12-14 |
 | 90 | [Subsets II](90-subsets-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 92 | [Reverse Linked List II](92-reverse-linked-list-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 93 | [Restore IP Addresses](93-restore-ip-addresses) | 🟡 Medium | Java | 6 | 2026-11-20 |
