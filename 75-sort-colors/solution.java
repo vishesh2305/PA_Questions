@@ -2,16 +2,17 @@
 // https://leetcode.com/problems/sort-colors/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-14 18:51:11
+// Submitted:  2026-12-14 18:52:43
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     42.8 MB (beats 70.13%)
+// Memory:     42.9 MB (beats 52.86%)
 // Topics:     Array, Two Pointers, Sorting, Quicksort, Bubble Sort
 
 class Solution {
     public void sortColors(int[] nums) {
         int left = 0;
+        int right = nums.length-1;
+
         int mid = 0;
-        int right = nums.length -1;
 
         while(mid <= right){
             if(nums[mid] == 0){
@@ -26,6 +27,5 @@ class Solution {
                 nums[mid] = temp;
             }
         }
-
     }
 }
