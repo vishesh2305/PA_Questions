@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 23:46:20.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 01:21:31.
 
-**Solved:** 257 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 13
+**Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -250,6 +250,7 @@
 | 1995 | [Count Special Quadruplets](1995-count-special-quadruplets) | 🟢 Easy | Java | 1 | 2026-11-27 |
 | 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 2073 | [Time Needed to Buy Tickets](2073-time-needed-to-buy-tickets) | 🟢 Easy | C++, Java | 5 | 2026-11-20 |
+| 2088 | [Count Fertile Pyramids in a Land](2088-count-fertile-pyramids-in-a-land) | 🔴 Hard | Java | 1 | 2026-12-15 |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference) | 🟡 Medium | Java | 3 | 2026-12-08 |
 | 2295 | [Replace Elements in an Array](2295-replace-elements-in-an-array) | 🟡 Medium | Java | 1 | 2026-12-11 |
