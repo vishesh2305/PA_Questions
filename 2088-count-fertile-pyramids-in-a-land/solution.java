@@ -1,0 +1,54 @@
+// 2088. Count Fertile Pyramids in a Land
+// https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
+// Difficulty: Hard
+// Language:   Java
+// Submitted:  2026-12-15 01:21:21
+// Runtime:    12 ms (beats 78.95%)
+// Memory:     69.1 MB (beats 10.53%)
+// Topics:     Array, Dynamic Programming, Matrix
+
+class Solution {
+    public int countPyramids(int[][] grid) {
+        int m = grid.length;
+        int n = grid[0].length;
+        int totalPyramids = 0;
+
+        // 1. Count upright pyramids (bottom-up)
+        int[][] dp = new int[m][n];
+        for (int r = m - 1; r >= 0; r--) {
+            for (int c = 0; c < n; c++) {
+                if (grid[r][c] == 1) {
+                    if (r == m - 1 || c == 0 || c == n - 1) {
+                        dp[r][c] = 1;
+                    } else {
+                        dp[r][c] = 1 + Math.min(
+                            dp[r + 1][c],
+                            Math.min(dp[r + 1][c - 1], dp[r + 1][c + 1])
+                        );
+                    }
+                    totalPyramids += dp[r][c] - 1;
+                }
+            }
+        }
+
+        // 2. Count inverse pyramids (top-down)
+        int[][] invDp = new int[m][n];
+        for (int r = 0; r < m; r++) {
+            for (int c = 0; c < n; c++) {
+                if (grid[r][c] == 1) {
+                    if (r == 0 || c == 0 || c == n - 1) {
+                        invDp[r][c] = 1;
+                    } else {
+                        invDp[r][c] = 1 + Math.min(
+                            invDp[r - 1][c],
+                            Math.min(invDp[r - 1][c - 1], invDp[r - 1][c + 1])
+                        );
+                    }
+                    totalPyramids += invDp[r][c] - 1;
+                }
+            }
+        }
+
+        return totalPyramids;
+    }
+}
