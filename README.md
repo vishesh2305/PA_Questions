@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 11:58:13.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 12:14:34.
 
 **Solved:** 251 · 🟢 Easy 115 · 🟡 Medium 123 · 🔴 Hard 13
 
@@ -31,7 +31,7 @@
 | 27 | [Remove Element](27-remove-element) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string) | 🟢 Easy | Java | 1 | 2026-09-28 |
 | 31 | [Next Permutation](31-next-permutation) | 🟡 Medium | Java | 4 | 2026-11-20 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array) | 🟡 Medium | Java | 7 | 2026-11-23 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array) | 🟡 Medium | Java | 8 | 2026-12-14 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array) | 🟡 Medium | C++, Java | 5 | 2026-12-14 |
 | 35 | [Search Insert Position](35-search-insert-position) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 5 | 2026-11-20 |
