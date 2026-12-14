@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 10:07:49.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 10:24:58.
 
-**Solved:** 249 · 🟢 Easy 114 · 🟡 Medium 122 · 🔴 Hard 13
+**Solved:** 250 · 🟢 Easy 115 · 🟡 Medium 122 · 🔴 Hard 13
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -228,6 +228,7 @@
 | 1472 | [Design Browser History](1472-design-browser-history) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](1581-customer-who-visited-but-did-not-make-any-transactions) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 1603 | [Design Parking System](1603-design-parking-system) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 1646 | [Get Maximum in Generated Array](1646-get-maximum-in-generated-array) | 🟢 Easy | Java | 1 | 2026-12-14 |
 | 1683 | [Invalid Tweets](1683-invalid-tweets) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
 | 1700 | [Number of Students Unable to Eat Lunch](1700-number-of-students-unable-to-eat-lunch) | 🟢 Easy | Java | 1 | 2026-10-06 |
 | 1729 | [Find Followers Count](1729-find-followers-count) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
