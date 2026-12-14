@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-14 11:37:11
-// Runtime:    21 ms (beats 11.64%)
-// Memory:     173.8 MB (beats 9.82%)
+// Submitted:  2026-12-14 11:38:33
+// Runtime:    12 ms (beats 29.82%)
+// Memory:     174.6 MB (beats 6.55%)
 // Topics:     Array, Hash Table
 
 class Solution {
@@ -21,6 +21,10 @@ class Solution {
         int[] result = new int[queries.length];
 
         for(int i=0; i<queries.length; i++){
+            if(queries[i] > map.size()){
+                result[i] = -1;
+                continue;
+            }
             if(map.containsKey(queries[i])){
                 result[i] = map.get(queries[i]);
             }else{
