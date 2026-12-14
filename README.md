@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 12:14:34.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 13:43:08.
 
 **Solved:** 251 · 🟢 Easy 115 · 🟡 Medium 123 · 🔴 Hard 13
 
@@ -204,7 +204,7 @@
 | 875 | [Koko Eating Bananas](875-koko-eating-bananas) | 🟡 Medium | Java | 7 | 2026-11-22 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 879 | [Profitable Schemes](879-profitable-schemes) | 🔴 Hard | Java | 1 | 2026-12-08 |
-| 912 | [Sort an Array](912-sort-an-array) | 🟡 Medium | Java | 4 | 2026-11-20 |
+| 912 | [Sort an Array](912-sort-an-array) | 🟡 Medium | Java | 5 | 2026-12-14 |
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls) | 🟢 Easy | Java | 1 | 2026-10-06 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
