@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 21:02:10.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 21:12:11.
 
 **Solved:** 254 · 🟢 Easy 117 · 🟡 Medium 124 · 🔴 Hard 13
 
@@ -250,7 +250,7 @@
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference) | 🟡 Medium | Java | 3 | 2026-12-08 |
 | 2295 | [Replace Elements in an Array](2295-replace-elements-in-an-array) | 🟡 Medium | Java | 1 | 2026-12-11 |
-| 2418 | [Sort the People](2418-sort-the-people) | 🟢 Easy | Java | 1 | 2026-12-14 |
+| 2418 | [Sort the People](2418-sort-the-people) | 🟢 Easy | Java | 2 | 2026-12-14 |
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](2461-maximum-sum-of-distinct-subarrays-with-length-k) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 2570 | [Merge Two 2D Arrays by Summing Values](2570-merge-two-2d-arrays-by-summing-values) | 🟢 Easy | Java | 1 | 2026-12-14 |
 | 2643 | [Row With Maximum Ones](2643-row-with-maximum-ones) | 🟢 Easy | Java | 1 | 2026-12-03 |
