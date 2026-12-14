@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 21:50:24.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 22:43:20.
 
 **Solved:** 256 · 🟢 Easy 118 · 🟡 Medium 125 · 🔴 Hard 13
 
@@ -218,7 +218,7 @@
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 1046 | [Last Stone Weight](1046-last-stone-weight) | 🟢 Easy | Java | 3 | 2026-12-08 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
-| 1122 | [Relative Sort Array](1122-relative-sort-array) | 🟢 Easy | Java | 1 | 2026-12-14 |
+| 1122 | [Relative Sort Array](1122-relative-sort-array) | 🟢 Easy | Java | 2 | 2026-12-14 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence) | 🟡 Medium | Java | 5 | 2026-11-26 |
 | 1148 | [Article Views I](1148-article-views-i) | 🟢 Easy | MySQL | 4 | 2026-11-20 |
