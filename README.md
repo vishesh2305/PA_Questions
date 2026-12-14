@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 11:37:22.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-14 11:38:43.
 
 **Solved:** 251 · 🟢 Easy 115 · 🟡 Medium 123 · 🔴 Hard 13
 
@@ -254,6 +254,6 @@
 | 2706 | [Buy Two Chocolates](2706-buy-two-chocolates) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 2965 | [Find Missing and Repeated Values](2965-find-missing-and-repeated-values) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 3010 | [Divide an Array Into Subarrays With Minimum Cost I](3010-divide-an-array-into-subarrays-with-minimum-cost-i) | 🟢 Easy | C++ | 4 | 2026-11-20 |
-| 3159 | [Find Occurrences of an Element in an Array](3159-find-occurrences-of-an-element-in-an-array) | 🟡 Medium | Java | 1 | 2026-12-14 |
+| 3159 | [Find Occurrences of an Element in an Array](3159-find-occurrences-of-an-element-in-an-array) | 🟡 Medium | Java | 2 | 2026-12-14 |
 | 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement) | 🟡 Medium | Java | 2 | 2026-12-12 |
 | 3884 | [First Matching Character From Both Ends](3884-first-matching-character-from-both-ends) | 🟢 Easy | Java | 4 | 2026-12-04 |
