@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 13:35:45.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 13:40:16.
 
 **Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -199,7 +199,7 @@
 | 706 | [Design HashMap](706-design-hashmap) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 733 | [Flood Fill](733-flood-fill) | 🟢 Easy | Java | 8 | 2026-11-20 |
 | 735 | [Asteroid Collision](735-asteroid-collision) | 🟡 Medium | Java | 2 | 2026-11-17 |
-| 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs) | 🟢 Easy | Java | 5 | 2026-12-15 |
+| 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs) | 🟢 Easy | Java | 6 | 2026-12-15 |
 | 779 | [K-th Symbol in Grammar](779-k-th-symbol-in-grammar) | 🟡 Medium | Java | 4 | 2026-12-15 |
 | 796 | [Rotate String](796-rotate-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 841 | [Keys and Rooms](841-keys-and-rooms) | 🟡 Medium | Java | 2 | 2026-11-15 |
