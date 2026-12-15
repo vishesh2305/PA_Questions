@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 13:40:16.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 17:40:42.
 
 **Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -26,7 +26,7 @@
 | 22 | [Generate Parentheses](22-generate-parentheses) | 🟡 Medium | Java | 6 | 2026-12-10 |
 | 23 | [Merge k Sorted Lists](23-merge-k-sorted-lists) | 🔴 Hard | Java | 1 | 2026-10-14 |
 | 24 | [Swap Nodes in Pairs](24-swap-nodes-in-pairs) | 🟡 Medium | C++, Java | 5 | 2026-12-10 |
-| 25 | [Reverse Nodes in k-Group](25-reverse-nodes-in-k-group) | 🔴 Hard | Java | 4 | 2026-11-20 |
+| 25 | [Reverse Nodes in k-Group](25-reverse-nodes-in-k-group) | 🔴 Hard | Java | 5 | 2026-12-15 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 27 | [Remove Element](27-remove-element) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string) | 🟢 Easy | Java | 1 | 2026-09-28 |
