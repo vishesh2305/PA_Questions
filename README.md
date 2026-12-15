@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 19:20:02.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 19:29:13.
 
 **Solved:** 259 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -34,7 +34,7 @@
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array) | 🟡 Medium | Java | 8 | 2026-12-14 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array) | 🟡 Medium | C++, Java | 5 | 2026-12-14 |
 | 35 | [Search Insert Position](35-search-insert-position) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 5 | 2026-11-20 |
+| 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 6 | 2026-12-15 |
 | 40 | [Combination Sum II](40-combination-sum-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 41 | [First Missing Positive](41-first-missing-positive) | 🔴 Hard | Java | 1 | 2026-12-02 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water) | 🔴 Hard | Java | 8 | 2026-12-01 |
