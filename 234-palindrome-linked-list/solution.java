@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/palindrome-linked-list/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-11-22 01:32:03
-// Runtime:    4 ms (beats 71.30%)
-// Memory:     93.9 MB (beats 74.63%)
+// Submitted:  2026-12-15 12:15:15
+// Runtime:    12 ms (beats 10.29%)
+// Memory:     102.3 MB (beats 5.06%)
 // Topics:     Linked List, Two Pointers, Stack, Recursion
 
 /**
@@ -18,39 +18,26 @@
  * }
  */
 class Solution {
+    private ListNode frontPointer;
     public boolean isPalindrome(ListNode head) {
-        if(head==null) return false;
+        frontPointer = head;
+        return checkPalindrome(head);
+    }
 
-        ListNode slow = head;
-        ListNode fast = head;
+    private boolean checkPalindrome(ListNode currentNode){
+        if(currentNode != null){
+            if(!checkPalindrome(currentNode.next)){
+                return false;
+            }
 
-        while(fast != null && fast.next != null){
-            slow = slow.next;
-            fast = fast.next.next;
+            if(currentNode.val != frontPointer.val){
+                return false;
+            }
+
+            frontPointer = frontPointer.next;
+
         }
-
-        fast = head;
-
-        ListNode curr = slow;
-        ListNode next = null;
-        ListNode prev = null;
-
-        while(curr != null){
-            next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-
-        slow = prev;
-
-        while(slow != null){
-            if(slow.val != fast.val) return false;
-
-            slow = slow.next;
-            fast = fast.next;
-        }
-
         return true;
+
     }
 }
