@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 19:11:17.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 19:20:02.
 
 **Solved:** 259 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -157,7 +157,7 @@
 | 387 | [First Unique Character in a String](387-first-unique-character-in-a-string) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 390 | [Elimination Game](390-elimination-game) | 🟡 Medium | Java | 2 | 2026-11-20 |
 | 392 | [Is Subsequence](392-is-subsequence) | 🟢 Easy | Java | 6 | 2026-11-20 |
-| 401 | [Binary Watch](401-binary-watch) | 🟢 Easy | Java | 1 | 2026-12-15 |
+| 401 | [Binary Watch](401-binary-watch) | 🟢 Easy | Java | 2 | 2026-12-15 |
 | 402 | [Remove K Digits](402-remove-k-digits) | 🟡 Medium | Java | 2 | 2026-11-15 |
 | 412 | [Fizz Buzz](412-fizz-buzz) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 424 | [Longest Repeating Character Replacement](424-longest-repeating-character-replacement) | 🟡 Medium | Java | 4 | 2026-11-20 |
