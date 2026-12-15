@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/permutations/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-15 19:43:13
-// Runtime:    1 ms (beats 89.60%)
-// Memory:     44.8 MB (beats 85.90%)
+// Submitted:  2026-12-15 19:45:41
+// Runtime:    2 ms (beats 50.49%)
+// Memory:     45.2 MB (beats 26.87%)
 // Topics:     Array, Backtracking
 
 class Solution {
@@ -12,11 +12,9 @@ class Solution {
     public List<List<Integer>> permute(int[] nums) {
         int n = nums.length;
         boolean[] used = new boolean[n];
-
         helper(nums, used, new ArrayList<>());
 
         return result;
-
     }
 
     private void helper(int[] nums, boolean[] used, List<Integer> ds){
@@ -28,11 +26,10 @@ class Solution {
         for(int i=0; i<nums.length; i++){
             if(used[i]) continue;
             ds.add(nums[i]);
-            used[i]= true;
+            used[i] = true;
             helper(nums, used, ds);
             used[i] = false;
             ds.remove(ds.size()-1);
         }
-
     }
 }
