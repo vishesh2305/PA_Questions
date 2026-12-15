@@ -2,16 +2,15 @@
 // https://leetcode.com/problems/permutations/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-11 21:48:55
-// Runtime:    1 ms (beats 89.46%)
-// Memory:     44.9 MB (beats 63.15%)
+// Submitted:  2026-12-15 19:43:13
+// Runtime:    1 ms (beats 89.60%)
+// Memory:     44.8 MB (beats 85.90%)
 // Topics:     Array, Backtracking
 
 class Solution {
     List<List<Integer>> result = new ArrayList<>();
     public List<List<Integer>> permute(int[] nums) {
         int n = nums.length;
-
         boolean[] used = new boolean[n];
 
         helper(nums, used, new ArrayList<>());
@@ -29,10 +28,10 @@ class Solution {
         for(int i=0; i<nums.length; i++){
             if(used[i]) continue;
             ds.add(nums[i]);
-            used[i] = true;
+            used[i]= true;
             helper(nums, used, ds);
             used[i] = false;
-            ds.remove(ds.size() - 1);
+            ds.remove(ds.size()-1);
         }
 
     }
