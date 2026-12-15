@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 13:00:20.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 13:22:33.
 
 **Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -51,7 +51,7 @@
 | 61 | [Rotate List](61-rotate-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 62 | [Unique Paths](62-unique-paths) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 69 | [Sqrt(x)](69-sqrtx) | 🟢 Easy | C++ | 4 | 2026-11-20 |
-| 70 | [Climbing Stairs](70-climbing-stairs) | 🟢 Easy | Java | 5 | 2026-12-10 |
+| 70 | [Climbing Stairs](70-climbing-stairs) | 🟢 Easy | Java | 6 | 2026-12-15 |
 | 71 | [Simplify Path](71-simplify-path) | 🟡 Medium | Java | 1 | 2026-09-22 |
 | 73 | [Set Matrix Zeroes](73-set-matrix-zeroes) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 74 | [Search a 2D Matrix](74-search-a-2d-matrix) | 🟡 Medium | Java | 4 | 2026-11-20 |
