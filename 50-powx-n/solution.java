@@ -2,15 +2,14 @@
 // https://leetcode.com/problems/powx-n/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-12-15 12:26:20
+// Submitted:  2026-12-15 12:27:36
 // Runtime:    1 ms (beats 97.13%)
-// Memory:     47.6 MB (beats 43.73%)
+// Memory:     47.7 MB (beats 31.73%)
 // Topics:     Math, Recursion
 
 class Solution {
     public double myPow(double x, int n) {
-
-        long power = n;
+        long pow = n;
 
         double ans = helper(x, n);
 
@@ -19,15 +18,14 @@ class Solution {
         }else{
             return ans;
         }
-
     }
 
-    private double helper(double x, int power){
-        if(power == 0) return 1;
+    private double helper(double x, int n){
+        if(n == 0) return 1;
 
-        double h = helper(x , power/2);
+        double h = helper(x, n/2);
 
-        if(power % 2==0) return h*h;
+        if(n % 2 == 0) return h*h;
 
         return x*h*h;
     }
