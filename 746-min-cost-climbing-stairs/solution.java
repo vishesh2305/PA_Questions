@@ -2,26 +2,34 @@
 // https://leetcode.com/problems/min-cost-climbing-stairs/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-12-15 13:35:36
+// Submitted:  2026-12-15 13:40:07
 // Runtime:    1 ms (beats 90.94%)
-// Memory:     44.6 MB (beats 10.41%)
+// Memory:     44.2 MB (beats 82.36%)
 // Topics:     Array, Dynamic Programming
 
 class Solution {
     public int minCostClimbingStairs(int[] cost) {
-        Integer[] memo = new Integer[cost.length];
-        return Math.min(mincost(cost,memo, 0), mincost(cost,memo, 1));
+        int n = cost.length;
+
+        int[] memo = new int[n];
+
+        Arrays.fill(memo, -1);
+
+        return Math.min(helper(cost, memo, 0), helper(cost, memo, 1));
+
     }
 
-    private int mincost(int[] cost,Integer[] memo, int index){
+    private int helper(int[] cost, int[] memo, int index){
         if(index >= cost.length) return 0;
 
-        if(memo[index] != null){
+
+        if(memo[index] != -1){
             return memo[index];
         }
 
-        memo[index] = cost[index] + Math.min(mincost(cost,memo, index+1), mincost(cost,memo, index+2));
+        memo[index] = cost[index] + Math.min(helper(cost, memo, index+1) , helper(cost, memo, index+2));
 
         return memo[index];
+
     }
 }
