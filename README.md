@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 11:41:24.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-15 11:44:42.
 
 **Solved:** 258 · 🟢 Easy 118 · 🟡 Medium 126 · 🔴 Hard 14
 
@@ -73,7 +73,7 @@
 | 101 | [Symmetric Tree](101-symmetric-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 103 | [Binary Tree Zigzag Level Order Traversal](103-binary-tree-zigzag-level-order-traversal) | 🟡 Medium | Java | 6 | 2026-11-20 |
-| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree) | 🟢 Easy | Java | 6 | 2026-12-15 |
+| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree) | 🟢 Easy | Java | 7 | 2026-12-15 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
 | 108 | [Convert Sorted Array to Binary Search Tree](108-convert-sorted-array-to-binary-search-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
@@ -127,7 +127,7 @@
 | 203 | [Remove Linked List Elements](203-remove-linked-list-elements) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 204 | [Count Primes](204-count-primes) | 🟡 Medium | C++, Java | 7 | 2026-11-20 |
 | 205 | [Isomorphic Strings](205-isomorphic-strings) | 🟢 Easy | Java | 1 | 2026-11-20 |
-| 206 | [Reverse Linked List](206-reverse-linked-list) | 🟢 Easy | Java | 5 | 2026-12-10 |
+| 206 | [Reverse Linked List](206-reverse-linked-list) | 🟢 Easy | Java | 6 | 2026-12-15 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum) | 🟡 Medium | Java | 5 | 2026-12-14 |
 | 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array) | 🟡 Medium | Java | 3 | 2026-11-15 |
 | 216 | [Combination Sum III](216-combination-sum-iii) | 🟡 Medium | Java | 5 | 2026-11-20 |
