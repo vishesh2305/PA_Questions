@@ -2,8 +2,8 @@
 // https://leetcode.com/problems/reverse-nodes-in-k-group/
 // Difficulty: Hard
 // Language:   Java
-// Submitted:  2026-12-15 17:40:32
-// Runtime:    1 ms (beats 42.73%)
+// Submitted:  2026-12-15 17:52:28
+// Runtime:    0 ms (beats 100.00%)
 // Memory:     45.9 MB (beats 51.08%)
 // Topics:     Linked List, Recursion
 
@@ -19,29 +19,29 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        if(k== 1) return head;
-
-        int n = 0;
-
+        if(k == 1) return head;
+        int nodes = 0;
         ListNode temp = head;
-
         while(temp != null){
-            n++;
+            nodes++;
             temp = temp.next;
         }
 
+        int groups = nodes/k;
+
         temp = head;
-        int groups = n / k;
+
         ListNode prevgrouptail = null;
+
         while(groups-->0){
             ListNode currgrouphead = temp;
             ListNode nextgrouphead = temp;
 
-            for(int i=0; i<k; i++){
+            for(int i=0; i<k;i++){
                 nextgrouphead = nextgrouphead.next;
             }
 
-            ListNode newhead = revList(currgrouphead, k);
+            ListNode newhead = revLL(currgrouphead, k);
 
             if(prevgrouptail == null){
                 head = newhead;
@@ -53,17 +53,19 @@ class Solution {
             currgrouphead.next = nextgrouphead;
 
             temp = nextgrouphead;
+
+
         }
 
-        return head;
-
+    return head;
 
     }
 
-    private ListNode revList(ListNode head, int k){
+    private ListNode revLL(ListNode head, int k){
         ListNode current = head;
-        ListNode prev = null;
         ListNode next = null;
+        ListNode prev = null;
+
         while(k-->0){
             next = current.next;
             current.next = prev;
