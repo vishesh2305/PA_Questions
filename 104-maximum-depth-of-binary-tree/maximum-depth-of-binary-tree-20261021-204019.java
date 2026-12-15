@@ -4,7 +4,7 @@
 // Language:   Java
 // Submitted:  2026-10-21 20:40:19
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     47 MB (beats 60.57%)
+// Memory:     47 MB (beats 50.27%)
 // Topics:     Tree, Depth-First Search, Breadth-First Search, Binary Tree
 
 /**
