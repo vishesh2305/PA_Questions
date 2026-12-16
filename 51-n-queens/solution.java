@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/n-queens/
 // Difficulty: Hard
 // Language:   Java
-// Submitted:  2026-12-16 12:41:55
+// Submitted:  2026-12-16 12:50:23
 // Runtime:    2 ms (beats 81.32%)
-// Memory:     46.5 MB (beats 8.69%)
+// Memory:     46.2 MB (beats 27.01%)
 // Topics:     Array, Backtracking, Algorithm X
 
 class Solution {
@@ -16,13 +16,12 @@ class Solution {
             Arrays.fill(row, '.');
         }
 
-        helper(board,n, 0);
-
+        helper(board, n, 0);
         return result;
-
     }
+
     private void helper(char[][] board, int N, int row){
-        if(row == N){
+        if(row==N){
             List<String> sub = new ArrayList<>();
             for(int i=0; i<N; i++){
                 sub.add(new String(board[i]));
@@ -41,7 +40,7 @@ class Solution {
 
     }
 
-    private boolean isSafe(char[][]board,int row, int col, int N){
+    private boolean isSafe(char[][] board, int row, int col, int N){
         for(int i=0; i<row; i++){
             if(board[i][col] == 'Q'){
                 return false;
@@ -50,8 +49,7 @@ class Solution {
 
         int i=row-1;
         int j=col-1;
-        
-        while(i >= 0 && j >= 0){
+        while(i>=0 && j>=0){
             if(board[i][j] == 'Q'){
                 return false;
             }
@@ -70,5 +68,7 @@ class Solution {
         }
 
         return true;
+
     }
+
 }
