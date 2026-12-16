@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/n-queens/
 // Difficulty: Hard
 // Language:   Java
-// Submitted:  2026-12-12 00:40:56
-// Runtime:    2 ms (beats 80.66%)
-// Memory:     45.5 MB (beats 98.00%)
+// Submitted:  2026-12-16 12:41:55
+// Runtime:    2 ms (beats 81.32%)
+// Memory:     46.5 MB (beats 8.69%)
 // Topics:     Array, Backtracking, Algorithm X
 
 class Solution {
@@ -16,33 +16,32 @@ class Solution {
             Arrays.fill(row, '.');
         }
 
-        helper(n, board, 0);
+        helper(board,n, 0);
 
         return result;
 
     }
-    private void helper(int n, char[][] board, int row){
-        if(row==n){
-            List<String> res = new ArrayList<>();
-
-            for(int i=0; i<n; i++){
-                res.add(new String(board[i]));
+    private void helper(char[][] board, int N, int row){
+        if(row == N){
+            List<String> sub = new ArrayList<>();
+            for(int i=0; i<N; i++){
+                sub.add(new String(board[i]));
             }
-            result.add(res);
+            result.add(sub);
             return;
         }
 
-        for(int i = 0; i < n; i++){
-            if(isSafe(board, row, i, n)){
+        for(int i=0; i<N; i++){
+            if(isSafe(board, row, i, N)){
                 board[row][i] = 'Q';
-                helper(n, board, row+1);
+                helper(board, N, row+1);
                 board[row][i] = '.';
             }
         }
 
     }
 
-    private boolean isSafe(char[][] board, int row, int col, int N){
+    private boolean isSafe(char[][]board,int row, int col, int N){
         for(int i=0; i<row; i++){
             if(board[i][col] == 'Q'){
                 return false;
@@ -51,8 +50,8 @@ class Solution {
 
         int i=row-1;
         int j=col-1;
-
-        while(i>=0 && j>=0){
+        
+        while(i >= 0 && j >= 0){
             if(board[i][j] == 'Q'){
                 return false;
             }
@@ -62,7 +61,7 @@ class Solution {
 
         i=row-1;
         j=col+1;
-        while(i >=0 && j < N){
+        while(i >= 0 && j < N){
             if(board[i][j] == 'Q'){
                 return false;
             }
