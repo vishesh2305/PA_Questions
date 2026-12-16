@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-16 12:50:32.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-16 14:24:25.
 
-**Solved:** 259 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 14
+**Solved:** 260 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 15
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array) | 🟡 Medium | Java | 8 | 2026-12-14 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array) | 🟡 Medium | C++, Java | 5 | 2026-12-14 |
 | 35 | [Search Insert Position](35-search-insert-position) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 37 | [Sudoku Solver](37-sudoku-solver) | 🔴 Hard | Java | 1 | 2026-12-16 |
 | 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 6 | 2026-12-15 |
 | 40 | [Combination Sum II](40-combination-sum-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 41 | [First Missing Positive](41-first-missing-positive) | 🔴 Hard | Java | 1 | 2026-12-02 |
