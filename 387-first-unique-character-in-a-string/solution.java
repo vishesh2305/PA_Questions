@@ -2,14 +2,13 @@
 // https://leetcode.com/problems/first-unique-character-in-a-string/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-06-04 02:00:06
-// Runtime:    5 ms (beats 98.74%)
-// Memory:     47.4 MB (beats 8.64%)
+// Submitted:  2026-12-16 19:09:13
+// Runtime:    5 ms (beats 99.36%)
+// Memory:     46.8 MB (beats 8.00%)
 // Topics:     Hash Table, String, Queue, Counting
 
 class Solution {
     public int firstUniqChar(String s) {
-
         int n = s.length();
 
         int[] freq = new int[26];
@@ -19,13 +18,11 @@ class Solution {
         }
 
         for(int i=0; i<n; i++){
-            if(freq[s.charAt(i) - 'a'] == 1) return i;
+            if(freq[s.charAt(i) - 'a'] == 1){
+                return i;
+            }
         }
 
         return -1;
-
-        
-
-
     }
 }
