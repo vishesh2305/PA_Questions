@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/intersection-of-two-linked-lists/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-07-12 13:44:39
-// Runtime:    1 ms (beats 99.96%)
-// Memory:     53 MB (beats 8.05%)
+// Submitted:  2026-12-16 19:29:10
+// Runtime:    1 ms (beats 99.93%)
+// Memory:     52.4 MB (beats 25.87%)
 // Topics:     Hash Table, Linked List, Two Pointers
 
 /**
@@ -20,24 +20,23 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
+        if(headA == null || headB == null) return null;
+        ListNode pa = headA;
+        ListNode pb = headB;
 
-        ListNode d1 = headA;
-        ListNode d2 = headB;
-
-        while(d1 != d2){
-            if(d1 == null){
-                d1 = headB;
+        while(pa != pb){
+            if(pa == null){
+                pa = headB;
             }else{
-                d1 = d1.next;
+                pa = pa.next;
             }
-            if(d2 == null){
-                d2 = headA;
+
+            if(pb == null){
+                pb = headA;
             }else{
-                d2 = d2.next;
+                pb = pb.next;
             }
         }
-
-        return d1;
-        
+        return pa;
     }
 }
