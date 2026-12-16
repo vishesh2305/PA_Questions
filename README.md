@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-16 19:09:23.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-16 19:29:19.
 
 **Solved:** 260 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 15
 
@@ -107,7 +107,7 @@
 | 152 | [Maximum Product Subarray](152-maximum-product-subarray) | 🟡 Medium | Java | 2 | 2026-11-29 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array) | 🟡 Medium | Python | 4 | 2026-11-20 |
 | 155 | [Min Stack](155-min-stack) | 🟡 Medium | Java | 1 | 2026-11-22 |
-| 160 | [Intersection of Two Linked Lists](160-intersection-of-two-linked-lists) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 160 | [Intersection of Two Linked Lists](160-intersection-of-two-linked-lists) | 🟢 Easy | Java | 5 | 2026-12-16 |
 | 162 | [Find Peak Element](162-find-peak-element) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 169 | [Majority Element](169-majority-element) | 🟢 Easy | Java | 4 | 2026-11-20 |
