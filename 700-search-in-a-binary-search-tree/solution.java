@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/search-in-a-binary-search-tree/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-07-21 02:46:50
+// Submitted:  2026-12-18 03:19:25
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     47.1 MB (beats 8.59%)
+// Memory:     46.6 MB (beats 16.60%)
 // Topics:     Tree, Binary Search Tree, Binary Tree
 
 /**
@@ -24,15 +24,17 @@
  */
 class Solution {
     public TreeNode searchBST(TreeNode root, int val) {
+        if(root==null) return null;
 
-        while(root != null && root.val != val){
-            if(root.val > val){
-                root = root.left;
-            }else{
-                root = root.right;
-            }
+        if(root.val == val){
+            return root;
         }
-        return root;
-        
+
+        if(val < root.val){
+            return searchBST(root.left, val);
+        }else{
+            return searchBST(root.right, val);
+        }
+
     }
 }
