@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-16 19:39:41.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 10:42:15.
 
-**Solved:** 260 · 🟢 Easy 119 · 🟡 Medium 126 · 🔴 Hard 15
+**Solved:** 261 · 🟢 Easy 120 · 🟡 Medium 126 · 🔴 Hard 15
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | 9 | [Palindrome Number](9-palindrome-number) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 11 | [Container With Most Water](11-container-with-most-water) | 🟡 Medium | Java | 7 | 2026-11-29 |
 | 13 | [Roman to Integer](13-roman-to-integer) | 🟢 Easy | Java | 1 | 2026-11-20 |
-| 14 | [Longest Common Prefix](14-longest-common-prefix) | 🟢 Easy | Java | 5 | 2026-12-16 |
+| 14 | [Longest Common Prefix](14-longest-common-prefix) | 🟢 Easy | Java | 6 | 2026-12-16 |
 | 15 | [3Sum](15-3sum) | 🟡 Medium | Java | 7 | 2026-11-24 |
 | 16 | [3Sum Closest](16-3sum-closest) | 🟡 Medium | Java | 2 | 2026-11-17 |
 | 17 | [Letter Combinations of a Phone Number](17-letter-combinations-of-a-phone-number) | 🟡 Medium | Java | 7 | 2026-12-10 |
@@ -167,6 +167,7 @@
 | 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array) | 🟢 Easy | Java | 1 | 2026-12-12 |
 | 451 | [Sort Characters By Frequency](451-sort-characters-by-frequency) | 🟡 Medium | C++, Java | 5 | 2026-11-20 |
 | 455 | [Assign Cookies](455-assign-cookies) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 459 | [Repeated Substring Pattern](459-repeated-substring-pattern) | 🟢 Easy | Java | 1 | 2026-12-17 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 491 | [Non-decreasing Subsequences](491-non-decreasing-subsequences) | 🟡 Medium | Java | 7 | 2026-11-20 |
 | 493 | [Reverse Pairs](493-reverse-pairs) | 🔴 Hard | Java | 4 | 2026-11-20 |
