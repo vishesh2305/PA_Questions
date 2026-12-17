@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 17:05:59.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 18:27:27.
 
 **Solved:** 262 · 🟢 Easy 120 · 🟡 Medium 126 · 🔴 Hard 16
 
@@ -169,7 +169,7 @@
 | 455 | [Assign Cookies](455-assign-cookies) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 459 | [Repeated Substring Pattern](459-repeated-substring-pattern) | 🟢 Easy | Java | 1 | 2026-12-17 |
 | 485 | [Max Consecutive Ones](485-max-consecutive-ones) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 491 | [Non-decreasing Subsequences](491-non-decreasing-subsequences) | 🟡 Medium | Java | 7 | 2026-11-20 |
+| 491 | [Non-decreasing Subsequences](491-non-decreasing-subsequences) | 🟡 Medium | Java | 8 | 2026-12-17 |
 | 493 | [Reverse Pairs](493-reverse-pairs) | 🔴 Hard | Java | 4 | 2026-11-20 |
 | 496 | [Next Greater Element I](496-next-greater-element-i) | 🟢 Easy | Java | 3 | 2026-10-13 |
 | 501 | [Find Mode in Binary Search Tree](501-find-mode-in-binary-search-tree) | 🟢 Easy | Java | 1 | 2026-11-09 |
