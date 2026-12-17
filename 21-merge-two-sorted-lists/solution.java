@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/merge-two-sorted-lists/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-12-15 12:35:27
+// Submitted:  2026-12-18 04:04:22
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     43.5 MB (beats 90.81%)
+// Memory:     43.8 MB (beats 33.75%)
 // Topics:     Linked List, Recursion
 
 /**
@@ -23,7 +23,7 @@ class Solution {
         if(list2 == null) return list1;
 
         if(list1.val < list2.val){
-            list1.next = mergeTwoLists(list1.next , list2);
+            list1.next = mergeTwoLists(list1.next, list2);
             return list1;
         }else{
             list2.next = mergeTwoLists(list1, list2.next);
