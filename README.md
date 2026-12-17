@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 02:54:54.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 03:11:40.
 
-**Solved:** 263 · 🟢 Easy 120 · 🟡 Medium 127 · 🔴 Hard 16
+**Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -138,6 +138,7 @@
 | 222 | [Count Complete Tree Nodes](222-count-complete-tree-nodes) | 🟡 Medium | Java | 2 | 2026-11-19 |
 | 226 | [Invert Binary Tree](226-invert-binary-tree) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 229 | [Majority Element II](229-majority-element-ii) | 🟡 Medium | Java | 4 | 2026-11-20 |
+| 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst) | 🟡 Medium | Java | 1 | 2026-12-18 |
 | 231 | [Power of Two](231-power-of-two) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 232 | [Implement Queue using Stacks](232-implement-queue-using-stacks) | 🟢 Easy | Java | 1 | 2026-11-06 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list) | 🟢 Easy | Java | 7 | 2026-12-15 |
