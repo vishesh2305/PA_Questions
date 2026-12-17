@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 03:32:09.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 03:35:50.
 
 **Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
@@ -73,7 +73,7 @@
 | 100 | [Same Tree](100-same-tree) | 🟢 Easy | Java | 5 | 2026-11-28 |
 | 101 | [Symmetric Tree](101-symmetric-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal) | 🟡 Medium | Java | 6 | 2026-12-18 |
-| 103 | [Binary Tree Zigzag Level Order Traversal](103-binary-tree-zigzag-level-order-traversal) | 🟡 Medium | Java | 6 | 2026-11-20 |
+| 103 | [Binary Tree Zigzag Level Order Traversal](103-binary-tree-zigzag-level-order-traversal) | 🟡 Medium | Java | 7 | 2026-12-18 |
 | 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree) | 🟢 Easy | Java | 7 | 2026-12-15 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal) | 🟡 Medium | Java | 6 | 2026-11-28 |
