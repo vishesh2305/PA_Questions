@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 00:56:18.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 01:45:32.
 
 **Solved:** 263 · 🟢 Easy 120 · 🟡 Medium 127 · 🔴 Hard 16
 
@@ -154,7 +154,7 @@
 | 328 | [Odd Even Linked List](328-odd-even-linked-list) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 342 | [Power of Four](342-power-of-four) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 344 | [Reverse String](344-reverse-string) | 🟢 Easy | Java | 5 | 2026-12-10 |
-| 347 | [Top K Frequent Elements](347-top-k-frequent-elements) | 🟡 Medium | Java | 7 | 2026-11-20 |
+| 347 | [Top K Frequent Elements](347-top-k-frequent-elements) | 🟡 Medium | Java | 8 | 2026-12-18 |
 | 384 | [Shuffle an Array](384-shuffle-an-array) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 387 | [First Unique Character in a String](387-first-unique-character-in-a-string) | 🟢 Easy | Java | 5 | 2026-12-16 |
 | 390 | [Elimination Game](390-elimination-game) | 🟡 Medium | Java | 2 | 2026-11-20 |
