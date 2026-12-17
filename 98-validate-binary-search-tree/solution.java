@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/validate-binary-search-tree/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-11-09 23:39:33
+// Submitted:  2026-12-18 02:54:44
 // Runtime:    0 ms (beats 100.00%)
-// Memory:     44.4 MB (beats 93.43%)
+// Memory:     44.6 MB (beats 44.39%)
 // Topics:     Tree, Depth-First Search, Binary Search Tree, Binary Tree
 
 /**
@@ -24,14 +24,16 @@
  */
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        return check(root, Long.MIN_VALUE, Long.MAX_VALUE);
+        return isBST(root, Long.MIN_VALUE, Long.MAX_VALUE);
     }
 
-    private boolean check(TreeNode root, long min, long max){
+    private boolean isBST(TreeNode root, long min, long max){
         if(root==null) return true;
 
-        if(root.val <= min || root.val >= max) return false;
+        if(root.val <= min || root.val >= max){
+            return false;
+        }
 
-        return check(root.left, min, root.val) && check(root.right, root.val, max);
+        return isBST(root.left, min, root.val) && isBST(root.right, root.val, max);
     }
 }
