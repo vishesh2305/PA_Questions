@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 01:45:32.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 02:54:54.
 
 **Solved:** 263 · 🟢 Easy 120 · 🟡 Medium 127 · 🔴 Hard 16
 
@@ -69,7 +69,7 @@
 | 92 | [Reverse Linked List II](92-reverse-linked-list-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 93 | [Restore IP Addresses](93-restore-ip-addresses) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 94 | [Binary Tree Inorder Traversal](94-binary-tree-inorder-traversal) | 🟢 Easy | Java | 5 | 2026-11-20 |
-| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree) | 🟡 Medium | Java | 5 | 2026-11-20 |
+| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree) | 🟡 Medium | Java | 6 | 2026-12-18 |
 | 100 | [Same Tree](100-same-tree) | 🟢 Easy | Java | 5 | 2026-11-28 |
 | 101 | [Symmetric Tree](101-symmetric-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal) | 🟡 Medium | Java | 5 | 2026-11-20 |
