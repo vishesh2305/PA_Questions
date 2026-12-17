@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 18:27:27.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 21:26:41.
 
-**Solved:** 262 · 🟢 Easy 120 · 🟡 Medium 126 · 🔴 Hard 16
+**Solved:** 263 · 🟢 Easy 120 · 🟡 Medium 127 · 🔴 Hard 16
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -101,6 +101,7 @@
 | 143 | [Reorder List](143-reorder-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal) | 🟢 Easy | Java | 5 | 2026-11-20 |
 | 145 | [Binary Tree Postorder Traversal](145-binary-tree-postorder-traversal) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 146 | [LRU Cache](146-lru-cache) | 🟡 Medium | Java | 1 | 2026-12-17 |
 | 148 | [Sort List](148-sort-list) | 🟡 Medium | Java | 1 | 2026-12-14 |
 | 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation) | 🟡 Medium | C++, Java | 7 | 2026-11-25 |
 | 151 | [Reverse Words in a String](151-reverse-words-in-a-string) | 🟡 Medium | Java | 4 | 2026-11-20 |
