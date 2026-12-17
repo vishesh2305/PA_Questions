@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 21:26:41.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 00:56:18.
 
 **Solved:** 263 · 🟢 Easy 120 · 🟡 Medium 127 · 🔴 Hard 16
 
@@ -80,7 +80,7 @@
 | 108 | [Convert Sorted Array to Binary Search Tree](108-convert-sorted-array-to-binary-search-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 109 | [Convert Sorted List to Binary Search Tree](109-convert-sorted-list-to-binary-search-tree) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 110 | [Balanced Binary Tree](110-balanced-binary-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
-| 112 | [Path Sum](112-path-sum) | 🟢 Easy | C++ | 4 | 2026-11-20 |
+| 112 | [Path Sum](112-path-sum) | 🟢 Easy | C++, Java | 5 | 2026-12-18 |
 | 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 116 | [Populating Next Right Pointers in Each Node](116-populating-next-right-pointers-in-each-node) | 🟡 Medium | Java | 4 | 2026-11-20 |
 | 118 | [Pascal's Triangle](118-pascals-triangle) | 🟢 Easy | Java | 5 | 2026-12-13 |
