@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 03:11:40.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-18 03:19:33.
 
 **Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
@@ -199,7 +199,7 @@
 | 680 | [Valid Palindrome II](680-valid-palindrome-ii) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 692 | [Top K Frequent Words](692-top-k-frequent-words) | 🟡 Medium | Java | 1 | 2026-11-18 |
 | 695 | [Max Area of Island](695-max-area-of-island) | 🟡 Medium | Java | 6 | 2026-11-20 |
-| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree) | 🟢 Easy | Java | 4 | 2026-11-20 |
+| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree) | 🟢 Easy | Java | 5 | 2026-12-18 |
 | 704 | [Binary Search](704-binary-search) | 🟢 Easy | Java | 6 | 2026-12-14 |
 | 706 | [Design HashMap](706-design-hashmap) | 🟢 Easy | Java | 4 | 2026-11-20 |
 | 733 | [Flood Fill](733-flood-fill) | 🟢 Easy | Java | 8 | 2026-11-20 |
