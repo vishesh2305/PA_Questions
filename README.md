@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 10:42:15.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-17 17:05:59.
 
-**Solved:** 261 · 🟢 Easy 120 · 🟡 Medium 126 · 🔴 Hard 15
+**Solved:** 262 · 🟢 Easy 120 · 🟡 Medium 126 · 🔴 Hard 16
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
@@ -213,6 +213,7 @@
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid) | 🟡 Medium | C++ | 4 | 2026-11-20 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls) | 🟢 Easy | Java | 1 | 2026-10-06 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array) | 🟢 Easy | Java | 5 | 2026-12-14 |
+| 980 | [Unique Paths III](980-unique-paths-iii) | 🔴 Hard | Java | 1 | 2026-12-17 |
 | 986 | [Interval List Intersections](986-interval-list-intersections) | 🟡 Medium | Java | 2 | 2026-12-14 |
 | 989 | [Add to Array-Form of Integer](989-add-to-array-form-of-integer) | 🟢 Easy | Java | 2 | 2026-12-13 |
 | 992 | [Subarrays with K Different Integers](992-subarrays-with-k-different-integers) | 🔴 Hard | Java | 1 | 2026-11-19 |
