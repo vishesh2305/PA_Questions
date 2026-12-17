@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-10-24 12:19:35
-// Runtime:    1 ms (beats 86.74%)
-// Memory:     43.3 MB (beats 70.71%)
+// Submitted:  2026-12-18 03:35:40
+// Runtime:    1 ms (beats 90.15%)
+// Memory:     43.4 MB (beats 22.34%)
 // Topics:     Tree, Breadth-First Search, Binary Tree
 
 /**
@@ -24,42 +24,40 @@
  */
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-
         List<List<Integer>> result = new ArrayList<>();
-
         if(root==null) return result;
-
-        int level = 1;
 
         Queue<TreeNode> q = new LinkedList<>();
 
-        q.add(root);
+        int level = 1;
+
+        q.offer(root);
 
         while(!q.isEmpty()){
-            int len = q.size();
+            int n = q.size();
+
             List<Integer> sublist = new ArrayList<>();
 
-            for(int i=0; i<len; i++){
+            for(int i=0; i<n; i++){
                 TreeNode curr = q.poll();
 
                 if(level % 2 == 0){
-                    sublist.add(0,curr.val);
+                    sublist.add(0, curr.val);
                 }else{
                     sublist.add(curr.val);
                 }
-                
+
                 if(curr.left != null){
-                    q.add(curr.left);
+                    q.offer(curr.left);
                 }
                 if(curr.right != null){
-                    q.add(curr.right);
+                    q.offer(curr.right);
                 }
+                
             }
-            result.add(sublist);
             level++;
+            result.add(sublist);
         }
-
         return result;
-        
     }
 }
