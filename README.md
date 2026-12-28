@@ -1,13 +1,13 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-27 19:13:50.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-28 16:21:35.
 
 **Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
 | # | Problem | Difficulty | Language(s) | Submissions | Last solved |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](1-two-sum) | 🟢 Easy | Java | 19 | 2026-12-27 |
-| 2 | [Add Two Numbers](2-add-two-numbers) | 🟡 Medium | Java | 6 | 2026-11-22 |
+| 2 | [Add Two Numbers](2-add-two-numbers) | 🟡 Medium | Java | 7 | 2026-12-28 |
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters) | 🟡 Medium | Java | 9 | 2026-12-14 |
 | 4 | [Median of Two Sorted Arrays](4-median-of-two-sorted-arrays) | 🔴 Hard | Java | 2 | 2026-11-27 |
 | 5 | [Longest Palindromic Substring](5-longest-palindromic-substring) | 🟡 Medium | C++, Java | 7 | 2026-11-26 |
