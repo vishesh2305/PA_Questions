@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/add-two-numbers/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-11-22 14:06:01
-// Runtime:    2 ms (beats 59.50%)
-// Memory:     46.1 MB (beats 63.55%)
+// Submitted:  2026-12-28 16:21:25
+// Runtime:    2 ms (beats 99.59%)
+// Memory:     46 MB (beats 54.86%)
 // Topics:     Linked List, Math, Recursion
 
 /**
