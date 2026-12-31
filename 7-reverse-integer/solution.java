@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/reverse-integer/
 // Difficulty: Medium
 // Language:   Java
-// Submitted:  2026-04-12 00:14:36
-// Runtime:    1 ms (beats 99.99%)
-// Memory:     42.6 MB (beats 33.15%)
+// Submitted:  2026-12-31 22:27:49
+// Runtime:    2 ms (beats 57.02%)
+// Memory:     42.6 MB (beats 6.57%)
 // Topics:     Math
 
 class Solution {
