@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-29 23:33:35.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-31 22:27:58.
 
 **Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
@@ -11,7 +11,7 @@
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters) | 🟡 Medium | Java | 10 | 2026-12-29 |
 | 4 | [Median of Two Sorted Arrays](4-median-of-two-sorted-arrays) | 🔴 Hard | Java | 2 | 2026-11-27 |
 | 5 | [Longest Palindromic Substring](5-longest-palindromic-substring) | 🟡 Medium | C++, Java | 7 | 2026-11-26 |
-| 7 | [Reverse Integer](7-reverse-integer) | 🟡 Medium | Java | 4 | 2026-11-20 |
+| 7 | [Reverse Integer](7-reverse-integer) | 🟡 Medium | Java | 5 | 2026-12-31 |
 | 9 | [Palindrome Number](9-palindrome-number) | 🟢 Easy | C++ | 4 | 2026-11-20 |
 | 11 | [Container With Most Water](11-container-with-most-water) | 🟡 Medium | Java | 7 | 2026-11-29 |
 | 13 | [Roman to Integer](13-roman-to-integer) | 🟢 Easy | Java | 1 | 2026-11-20 |
