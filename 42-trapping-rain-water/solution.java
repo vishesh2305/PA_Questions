@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/trapping-rain-water/
 // Difficulty: Hard
 // Language:   Java
-// Submitted:  2026-12-01 01:38:07
-// Runtime:    1 ms (beats 87.19%)
-// Memory:     48.4 MB (beats 15.35%)
+// Submitted:  2027-01-01 22:28:02
+// Runtime:    1 ms (beats 99.81%)
+// Memory:     48.4 MB (beats 7.96%)
 // Topics:     Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack
 
 class Solution {
@@ -24,11 +24,6 @@ class Solution {
         for(int i=n-2; i>=0; i--){
             suffix[i] = Math.max(suffix[i+1], height[i]);
         }
-
-        
-
-        int left = 0;
-        int right = n-1;
 
         int total = 0;
 
