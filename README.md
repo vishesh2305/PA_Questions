@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2026-12-31 22:27:58.
+> Auto-synced from LeetCode by the LeetHub Sync browser extension. Last updated 2027-01-01 22:28:11.
 
 **Solved:** 264 · 🟢 Easy 120 · 🟡 Medium 128 · 🔴 Hard 16
 
@@ -38,7 +38,7 @@
 | 39 | [Combination Sum](39-combination-sum) | 🟡 Medium | Java | 6 | 2026-12-15 |
 | 40 | [Combination Sum II](40-combination-sum-ii) | 🟡 Medium | Java | 5 | 2026-11-20 |
 | 41 | [First Missing Positive](41-first-missing-positive) | 🔴 Hard | Java | 1 | 2026-12-02 |
-| 42 | [Trapping Rain Water](42-trapping-rain-water) | 🔴 Hard | Java | 8 | 2026-12-01 |
+| 42 | [Trapping Rain Water](42-trapping-rain-water) | 🔴 Hard | Java | 9 | 2027-01-01 |
 | 46 | [Permutations](46-permutations) | 🟡 Medium | Java | 10 | 2026-12-15 |
 | 47 | [Permutations II](47-permutations-ii) | 🟡 Medium | Java | 6 | 2026-11-20 |
 | 48 | [Rotate Image](48-rotate-image) | 🟡 Medium | Java | 4 | 2026-11-20 |
