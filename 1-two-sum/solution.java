@@ -2,9 +2,9 @@
 // https://leetcode.com/problems/two-sum/
 // Difficulty: Easy
 // Language:   Java
-// Submitted:  2026-12-27 19:13:41
-// Runtime:    6 ms (beats 46.55%)
-// Memory:     46.1 MB (beats 94.74%)
+// Submitted:  2027-01-02 22:20:59
+// Runtime:    6 ms (beats 46.78%)
+// Memory:     46.3 MB (beats 82.32%)
 // Topics:     Array, Hash Table
 
 class Solution {
