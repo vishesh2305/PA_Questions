@@ -1,11 +1,10 @@
 // 37. Sudoku Solver
 // https://leetcode.com/problems/sudoku-solver/
-// Difficulty: Hard
+// Difficulty: Unknown
 // Language:   Java
-// Submitted:  2026-12-16 14:30:24
-// Runtime:    390 ms (beats 41.94%)
-// Memory:     42.4 MB (beats 55.56%)
-// Topics:     Array, Hash Table, Backtracking, Matrix, Algorithm X, Dancing Links
+// Submitted:  2027-01-02 22:20:25
+// Runtime:    391 ms (beats 34.70%)
+// Memory:     42.8 MB (beats 8.30%)
 
 class Solution {
     public void solveSudoku(char[][] board) {
